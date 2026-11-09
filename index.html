@@ -10,959 +10,1227 @@
     gtag('config', 'G-ME75254Q4W');
   </script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal academic homepage of Jungmyung Wi." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jungmyung Wi</title>
+  <meta name="description" content="Jungmyung Wi — M.S. student in Artificial Intelligence at Korea University, working on visual generative models and vision-language models." />
+  <meta name="author" content="Jungmyung Wi" />
+  <meta name="theme-color" content="#07070c" />
+  <meta property="og:title" content="Jungmyung Wi" />
+  <meta property="og:description" content="M.S. student in Artificial Intelligence at Korea University, working on visual generative models and vision-language models." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thedarkknight-21th.github.io/" />
+  <meta property="og:image" content="https://thedarkknight-21th.github.io/images/real_profile1.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='.5' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%23db2777'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='white'%3EJW%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" />
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
 
   <style>
+    @property --angle {
+      syntax: "<angle>";
+      initial-value: 0deg;
+      inherits: false;
+    }
+
     :root {
-      --bg: #f8fbff;
-      --text: #0f172a;
-      --muted: #5f6f89;
-      --line: #dbe7f5;
+      --bg: #07070c;
+      --ink: #f6f6fb;
+      --text: #b7b7c9;
+      --muted: #80809a;
+      --surface: rgba(255, 255, 255, 0.035);
+      --surface-2: rgba(255, 255, 255, 0.07);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.2);
+      --violet: #a78bfa;
+      --blue: #60a5fa;
+      --cyan: #22d3ee;
+      --pink: #f472b6;
+      --amber: #fbbf24;
+      --emerald: #34d399;
+      --grad: linear-gradient(100deg, #a78bfa 0%, #60a5fa 35%, #22d3ee 62%, #f472b6 100%);
+      --name-grad: linear-gradient(95deg, #f5f3ff 0%, #c4b5fd 38%, #7dd3fc 70%, #f9a8d4 100%);
+      --ring: conic-gradient(from var(--angle), #7c3aed, #2563eb, #06b6d4, #db2777, #f59e0b, #7c3aed);
+      --spot: rgba(167, 139, 250, 0.16);
+      --blob-opacity: 0.55;
+      --grid-line: rgba(255, 255, 255, 0.05);
+      --noise-opacity: 0.07;
+      --nav-bg: rgba(14, 14, 24, 0.62);
+      --shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.85);
+      --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+      --sans: "Geist", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      color-scheme: dark;
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f5f5fb;
+      --ink: #0b0b16;
+      --text: #4a4a60;
+      --muted: #85859c;
+      --surface: rgba(255, 255, 255, 0.6);
+      --surface-2: rgba(255, 255, 255, 0.9);
+      --border: rgba(30, 30, 80, 0.09);
+      --border-strong: rgba(30, 30, 80, 0.2);
+      --violet: #7c3aed;
       --blue: #2563eb;
-      --blue2: #7c3aed;
-      --cyan: #06b6d4;
-      --green: #22c55e;
-      --card: rgba(255, 255, 255, 0.78);
-      --shadow: 0 24px 70px rgba(15, 23, 42, 0.10);
+      --cyan: #0891b2;
+      --pink: #db2777;
+      --amber: #c2700a;
+      --emerald: #059669;
+      --grad: linear-gradient(100deg, #7c3aed 0%, #2563eb 40%, #0891b2 65%, #db2777 100%);
+      --name-grad: linear-gradient(95deg, #1e1048 0%, #6d28d9 38%, #2563eb 70%, #db2777 100%);
+      --spot: rgba(124, 58, 237, 0.09);
+      --blob-opacity: 0.3;
+      --grid-line: rgba(30, 30, 80, 0.055);
+      --noise-opacity: 0.035;
+      --nav-bg: rgba(255, 255, 255, 0.66);
+      --shadow: 0 30px 80px -36px rgba(50, 30, 120, 0.4);
+      color-scheme: light;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--text);
-      background:
-        radial-gradient(circle at 12% 8%, rgba(37, 99, 235, 0.15), transparent 28%),
-        radial-gradient(circle at 88% 18%, rgba(124, 58, 237, 0.13), transparent 30%),
-        radial-gradient(circle at 52% 92%, rgba(6, 182, 212, 0.13), transparent 32%),
-        linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
-      min-height: 100vh;
+      background: var(--bg);
+      font-family: var(--sans);
+      font-size: 15.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
+    ::selection { background: rgba(167, 139, 250, 0.35); color: var(--ink); }
+
+    a { color: inherit; text-decoration: none; }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--violet);
+      outline-offset: 3px;
+      border-radius: 8px;
     }
 
-    .page {
-      width: min(1160px, calc(100% - 40px));
-      margin: 0 auto;
+    .grad-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
     }
+
+    /* ================= background ================= */
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background: var(--bg);
+      transition: background-color 0.4s ease;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: var(--blob-opacity);
+      will-change: transform;
+      transition: opacity 0.4s ease;
+    }
+
+    .b1 { width: 560px; height: 560px; top: -200px; left: -140px; background: #7c3aed; animation: drift1 22s ease-in-out infinite alternate; }
+    .b2 { width: 480px; height: 480px; top: -120px; right: -160px; background: #2563eb; animation: drift2 26s ease-in-out infinite alternate; }
+    .b3 { width: 420px; height: 420px; top: 46%; left: 30%; background: #db2777; opacity: calc(var(--blob-opacity) * 0.6); animation: drift3 30s ease-in-out infinite alternate; }
+    .b4 { width: 400px; height: 400px; bottom: -160px; right: 4%; background: #06b6d4; opacity: calc(var(--blob-opacity) * 0.75); animation: drift1 28s ease-in-out infinite alternate-reverse; }
+
+    @keyframes drift1 { to { transform: translate(120px, 80px) scale(1.12); } }
+    @keyframes drift2 { to { transform: translate(-140px, 120px) scale(0.92); } }
+    @keyframes drift3 { to { transform: translate(-160px, -90px) scale(1.15); } }
+
+    .grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 55% at 50% 0%, #000 25%, transparent 75%);
+      mask-image: radial-gradient(ellipse 80% 55% at 50% 0%, #000 25%, transparent 75%);
+    }
+
+    .noise {
+      position: absolute;
+      inset: 0;
+      opacity: var(--noise-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* ================= nav ================= */
 
     .nav {
-      position: sticky;
-      top: 18px;
-      z-index: 10;
-      margin-top: 18px;
-      padding: 14px 18px;
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 30;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      border: 1px solid var(--line);
+      gap: 4px;
+      padding: 6px;
+      border: 1px solid var(--border);
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.76);
-      backdrop-filter: blur(16px);
-      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.07);
+      background: var(--nav-bg);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      backdrop-filter: blur(18px) saturate(160%);
+      box-shadow: var(--shadow);
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 850;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-mark {
-      width: 32px;
-      height: 32px;
+    .mark {
+      width: 34px;
+      height: 34px;
       display: grid;
       place-items: center;
-      border-radius: 11px;
-      color: white;
-      background: linear-gradient(135deg, var(--blue), var(--blue2));
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
-      font-size: 13px;
+      border-radius: 999px;
+      color: #fff;
+      font: 700 12.5px/1 var(--display);
+      letter-spacing: 0.02em;
+      background: conic-gradient(from 210deg, #7c3aed, #2563eb, #06b6d4, #db2777, #7c3aed);
+      margin-right: 6px;
     }
 
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      color: #32425d;
-      font-size: 14px;
-      font-weight: 700;
+    .nav-name {
+      display: none;
+      font: 600 14px var(--display);
+      color: var(--ink);
+      margin-right: 10px;
     }
+
+    .nav-link {
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .nav-link:hover, .nav-link.active { color: var(--ink); background: var(--surface-2); }
+
+    .theme-btn {
+      width: 34px;
+      height: 34px;
+      margin-left: 6px;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+      transition: color 0.2s ease, border-color 0.2s ease, transform 0.3s ease;
+    }
+
+    .theme-btn:hover { color: var(--ink); border-color: var(--border-strong); transform: rotate(18deg); }
+    .theme-btn svg[hidden] { display: none; }
+
+    .icon {
+      width: 15px;
+      height: 15px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* ================= layout ================= */
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    main.wrap { padding-top: 136px; }
+
+    /* ================= hero ================= */
 
     .hero {
-      padding: 108px 0 58px;
-      text-align: center;
-    }
-
-    .hero-inner {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 340px;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 72px;
       align-items: center;
-      gap: clamp(36px, 6vw, 72px);
-      text-align: left;
     }
 
-    .hero-copy {
-      min-width: 0;
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
-    .hero-photo-wrap {
-      position: relative;
-      width: min(100%, 340px);
-      justify-self: end;
-    }
-
-    .hero-photo-wrap::before {
-      content: "";
-      position: absolute;
-      inset: -18px;
-      border-radius: 34px;
-      background:
-        radial-gradient(circle at 25% 18%, rgba(6, 182, 212, 0.22), transparent 34%),
-        linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(124, 58, 237, 0.15));
-      filter: blur(2px);
-      z-index: -1;
-    }
-
-    .hero-photo {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      object-position: center 24%;
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      border-radius: 30px;
-      background: rgba(255, 255, 255, 0.72);
-      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.18);
-    }
-
-    .eyebrow {
+    .status {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 8px 14px;
-      border: 1px solid #cfe0ff;
+      gap: 10px;
+      padding: 6px 14px 6px 11px;
+      border: 1px solid var(--border);
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.72);
-      color: var(--blue);
-      font-weight: 850;
-      font-size: 14px;
-      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.08);
+      background: var(--surface);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      font: 500 12.5px var(--mono);
+      color: var(--text);
     }
+
+    .status .dot {
+      position: relative;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .status .dot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: var(--emerald);
+      animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+
+    .status .dot.still::after { display: none; }
+    .status .dot.violet { background: var(--violet); }
+
+    @keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
 
     h1 {
-      margin: 26px 0 16px;
-      max-width: 940px;
-      font-size: clamp(52px, 9vw, 104px);
-      line-height: 0.94;
-      letter-spacing: -0.08em;
+      margin: 22px 0 16px;
+      padding-bottom: 0.08em;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(44px, 7.2vw, 88px);
+      line-height: 0.95;
+      letter-spacing: -0.042em;
+      white-space: nowrap;
+      background: var(--name-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: var(--ink);
     }
 
-    .subtitle {
-      max-width: 820px;
-      margin: 0;
+    h1 .period {
+      -webkit-text-fill-color: var(--pink);
+      color: var(--pink);
+    }
+
+    .tagline {
+      margin: 0 0 22px;
+      font: 500 14px var(--mono);
       color: var(--muted);
-      font-size: clamp(18px, 2vw, 23px);
-      line-height: 1.75;
-      letter-spacing: -0.015em;
     }
 
-    .hero-actions {
-      margin-top: 34px;
+    .tagline .arrow { color: var(--cyan); margin-right: 6px; }
+
+    .rotator {
+      display: inline-block;
+      font-weight: 600;
+      transition: opacity 0.35s ease, transform 0.35s ease, filter 0.35s ease;
+    }
+
+    .rotator.out { opacity: 0; transform: translateY(8px); filter: blur(6px); }
+
+    .bio { max-width: 600px; }
+    .bio p { margin: 0 0 12px; }
+    .bio strong { color: var(--ink); font-weight: 600; }
+
+    .bio a {
+      color: var(--ink);
+      background: linear-gradient(90deg, var(--violet), var(--cyan)) no-repeat 0 100% / 100% 1px;
+      padding-bottom: 1px;
+      transition: background-size 0.3s ease;
+    }
+
+    .bio a:hover { background-size: 100% 2px; }
+
+    .actions {
       display: flex;
-      justify-content: flex-start;
-      gap: 12px;
       flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 8px;
-      padding: 13px 19px;
-      border-radius: 999px;
-      font-weight: 850;
-      font-size: 15px;
-      border: 1px solid rgba(15, 23, 42, 0.08);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-      white-space: nowrap;
+      padding: 10px 17px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
 
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
-    }
+    .btn:hover { transform: translateY(-2px); }
 
     .btn-primary {
-      color: white;
-      background: linear-gradient(135deg, #4f46e5, #2563eb);
+      color: #fff;
+      background: linear-gradient(120deg, #7c3aed, #2563eb 55%, #0891b2);
+      box-shadow: 0 12px 32px -12px rgba(124, 58, 237, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.25);
     }
 
-    .btn-dark {
-      color: white;
-      background: #111827;
+    .btn-primary:hover { box-shadow: 0 18px 40px -12px rgba(124, 58, 237, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+
+    .btn-ghost {
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
     }
 
-    .btn-light {
-      color: #172554;
-      background: rgba(255, 255, 255, 0.80);
+    .btn-ghost:hover { border-color: var(--border-strong); background: var(--surface-2); }
+
+    /* portrait */
+
+    .portrait {
+      position: relative;
+      width: 330px;
+      justify-self: end;
+      transition: transform 0.25s ease-out;
+      will-change: transform;
     }
+
+    .portrait::before {
+      content: "";
+      position: absolute;
+      inset: -22px;
+      z-index: -1;
+      border-radius: 44px;
+      background: var(--ring);
+      filter: blur(44px);
+      opacity: 0.6;
+      animation: spin 9s linear infinite;
+    }
+
+    .frame {
+      padding: 2px;
+      border-radius: 30px;
+      background: var(--ring);
+      animation: spin 9s linear infinite;
+    }
+
+    .frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 24%;
+      border-radius: 28px;
+      background: #111;
+    }
+
+    @keyframes spin { to { --angle: 360deg; } }
+
+    /* ================= sections ================= */
 
     section {
-      padding: 28px 0;
+      padding-top: 76px;
+      scroll-margin-top: 30px;
     }
 
-    .section-card {
-      border: 1px solid var(--line);
-      border-radius: 34px;
-      background: var(--card);
-      backdrop-filter: blur(18px);
-      box-shadow: var(--shadow);
-      padding: clamp(24px, 4vw, 44px);
-    }
-
-    .section-title {
-      margin: 0 0 10px;
-      color: var(--blue);
-      font-size: 13px;
-      font-weight: 950;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-    }
-
-    h2 {
-      margin: 0 0 18px;
-      font-size: clamp(30px, 4vw, 48px);
-      line-height: 1.05;
-      letter-spacing: -0.055em;
-    }
-
-    h3 {
-      margin: 0;
-      letter-spacing: -0.035em;
-    }
-
-    p {
-      color: var(--muted);
-      font-size: 17px;
-      line-height: 1.75;
-      margin: 0;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
+    .sec-head {
+      display: flex;
+      align-items: baseline;
       gap: 14px;
-      margin-top: 32px;
+      margin-bottom: 20px;
     }
 
-    .stat {
-      padding: 19px;
-      border-radius: 24px;
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      background: rgba(255, 255, 255, 0.72);
-      text-align: left;
+    .sec-num { font: 500 12.5px var(--mono); }
+
+    .sec-head h2 {
+      margin: 0;
+      font: 650 32px/1.1 var(--display);
+      letter-spacing: -0.035em;
+      color: var(--ink);
     }
 
-    .stat b {
-      display: block;
-      font-size: 30px;
-      letter-spacing: -0.06em;
-      margin-bottom: 4px;
+    .sec-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      align-self: center;
+      background: linear-gradient(90deg, var(--border-strong), transparent);
     }
 
-    .stat span {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.5;
-      font-weight: 650;
+    .panel {
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--surface);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-top: 24px;
-    }
+    /* news */
 
-    .mini-card {
-      padding: 20px;
-      border-radius: 24px;
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      background: rgba(255, 255, 255, 0.72);
-    }
-
-    .mini-card strong {
-      display: block;
-      margin-bottom: 8px;
-      font-size: 17px;
-      letter-spacing: -0.02em;
-    }
-
-    .mini-card p {
-      font-size: 15.5px;
-    }
+    .news { padding: 14px 24px; }
 
     .timeline {
-      display: grid;
-      gap: 14px;
-      margin-top: 24px;
-    }
-
-    .timeline-item {
       position: relative;
-      padding: 22px;
-      border-radius: 26px;
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      background: rgba(255, 255, 255, 0.72);
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 24px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 16px;
+      bottom: 16px;
+      width: 1px;
+      background: linear-gradient(var(--violet), var(--cyan) 60%, transparent);
+    }
+
+    .t-item {
+      position: relative;
       display: grid;
-      grid-template-columns: 170px 1fr;
-      gap: 20px;
-    }
-
-    .time {
-      color: var(--blue);
-      font-weight: 900;
-      font-size: 14px;
-    }
-
-    .timeline-item h3 {
-      font-size: 22px;
-      margin-bottom: 8px;
-    }
-
-    .timeline-item p {
-      font-size: 15.8px;
-    }
-
-    .pub-list {
-      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
       gap: 16px;
-      margin-top: 24px;
+      padding: 9px 0;
     }
+
+    .t-item::before {
+      content: "";
+      position: absolute;
+      left: -24px;
+      top: 16px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--violet);
+      box-shadow: 0 0 14px var(--violet);
+    }
+
+    .t-item:first-child::before {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      box-shadow: 0 0 16px var(--cyan);
+    }
+
+    .t-date {
+      font: 500 12.5px var(--mono);
+      color: var(--muted);
+      padding-top: 2px;
+      white-space: nowrap;
+    }
+
+    .t-item b { color: var(--ink); font-weight: 600; }
+
+    .t-item a {
+      color: var(--ink);
+      background: linear-gradient(90deg, var(--violet), var(--cyan)) no-repeat 0 100% / 100% 1px;
+    }
+
+    .hot {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font: 600 10.5px/1.6 var(--mono);
+      letter-spacing: 0.06em;
+      color: #fff;
+      background: linear-gradient(120deg, #db2777, #7c3aed);
+      vertical-align: 1px;
+    }
+
+    /* publications */
 
     .pub {
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      border-radius: 28px;
-      background: rgba(255, 255, 255, 0.72);
-      padding: 24px;
+      position: relative;
+      display: grid;
+      grid-template-columns: 136px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 24px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--surface);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease;
     }
 
-    .pub-head {
+    .pub + .pub { margin-top: 10px; }
+
+    .pub::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 50%), var(--spot), transparent 45%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .pub::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      border-radius: inherit;
+      background: var(--grad);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .pub:hover { transform: translateY(-2px); }
+    .pub:hover::before, .pub:hover::after { opacity: 1; }
+
+    .pub > * { position: relative; z-index: 1; }
+
+    .pub-side {
       display: flex;
+      flex-direction: column;
       align-items: flex-start;
-      justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 8px;
-    }
-
-    .pub h3 {
-      font-size: clamp(21px, 2.3vw, 28px);
-      line-height: 1.15;
-    }
-
-    .tag-row {
-      display: flex;
       gap: 8px;
-      flex-wrap: wrap;
-      margin: 12px 0 14px;
     }
 
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
+    .badge {
+      --c: var(--violet);
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font: 600 12px/1.5 var(--mono);
+      color: var(--c);
+      border: 1px solid color-mix(in srgb, var(--c) 42%, transparent);
+      background: color-mix(in srgb, var(--c) 13%, transparent);
       white-space: nowrap;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: #eef4ff;
-      color: #1d4ed8;
-      font-weight: 850;
-      font-size: 12px;
     }
 
-    .tag.purple {
-      background: #f3e8ff;
-      color: #7e22ce;
+    .badge.neurips { --c: var(--violet); }
+    .badge.eccv { --c: var(--blue); }
+    .badge.ijcv { --c: var(--emerald); }
+    .badge.eaai { --c: var(--amber); }
+    .badge.kiise { --c: var(--pink); }
+
+    .who {
+      font: 500 11.5px var(--mono);
+      color: var(--muted);
     }
 
-    .tag.green {
-      background: #dcfce7;
-      color: #15803d;
+    .who.lead { font-weight: 600; }
+
+    .pub-title {
+      margin: 0 0 5px;
+      font: 600 16.5px/1.42 var(--sans);
+      letter-spacing: -0.012em;
+      color: var(--ink);
     }
 
-    .tag.gray {
-      background: #f1f5f9;
-      color: #475569;
+    .pub-authors {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
     }
 
-    .pub p {
-      font-size: 15.8px;
-      margin-top: 6px;
+    .me {
+      color: var(--ink);
+      font-weight: 600;
+      background: linear-gradient(90deg, var(--violet), var(--cyan)) no-repeat 0 100% / 100% 1.5px;
+      padding-bottom: 1px;
+    }
+
+    .pub-venue {
+      margin: 3px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
     }
 
     .pub-links {
       display: flex;
-      gap: 10px;
       flex-wrap: wrap;
-      margin-top: 14px;
+      gap: 6px;
+      margin-top: 12px;
     }
 
-    .small-link {
+    .pub-links a {
       display: inline-flex;
-      padding: 9px 12px;
-      border-radius: 999px;
-      background: #111827;
-      color: white;
-      font-size: 13px;
-      font-weight: 850;
-    }
-
-    .project-card {
-      margin-top: 24px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 18px;
-      align-items: stretch;
-    }
-
-    .project-main {
-      padding: 28px;
-      border-radius: 28px;
-      color: white;
-      background:
-        radial-gradient(circle at 80% 15%, rgba(255,255,255,0.20), transparent 26%),
-        linear-gradient(135deg, #111827, #1d4ed8 55%, #7c3aed);
-      min-height: 270px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .project-main::after {
-      content: "";
-      position: absolute;
-      right: -70px;
-      bottom: -90px;
-      width: 260px;
-      height: 260px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.12);
-    }
-
-    .project-main h3 {
-      position: relative;
-      max-width: 680px;
-      font-size: clamp(28px, 4vw, 46px);
-      line-height: 1.05;
-      letter-spacing: -0.055em;
-    }
-
-    .project-main p {
-      position: relative;
-      color: rgba(255, 255, 255, 0.82);
-      max-width: 620px;
-      margin-top: 16px;
-    }
-
-    .project-side {
-      display: grid;
-      gap: 14px;
-    }
-
-    .project-link {
-      padding: 20px;
-      border-radius: 24px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.78);
-      font-weight: 850;
-      display: flex;
       align-items: center;
-      justify-content: space-between;
+      gap: 5px;
+      padding: 4px 11px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--surface-2);
+      font: 500 12px/1.5 var(--mono);
+      color: var(--ink);
+      transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .skills {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-top: 24px;
+    .pub-links a::after {
+      content: "↗";
+      color: var(--muted);
+      transition: color 0.2s ease, transform 0.2s ease;
     }
 
-    .skill-block {
-      padding: 22px;
-      border-radius: 26px;
-      border: 1px solid rgba(219, 231, 245, 0.95);
-      background: rgba(255, 255, 255, 0.72);
+    .pub-links a:hover { color: var(--violet); border-color: var(--violet); }
+    .pub-links a:hover::after { color: var(--violet); transform: translate(1px, -1px); }
+
+    .legend {
+      margin: 14px 0 0 4px;
+      font: 500 12px var(--mono);
+      color: var(--muted);
     }
 
-    .skill-block h3 {
-      font-size: 20px;
-      margin-bottom: 12px;
-    }
+    /* education + awards */
 
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
-
-    .chip {
-      padding: 8px 11px;
-      border-radius: 999px;
-      background: #eef4ff;
-      color: #1d4ed8;
-      font-size: 13px;
-      font-weight: 800;
-    }
-
-    .contact-panel {
+    .duo {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
-      margin-top: 20px;
     }
 
-    .contact-link {
-      padding: 20px;
-      border-radius: 24px;
-      background: rgba(255,255,255,0.78);
-      border: 1px solid var(--line);
-      font-weight: 900;
-      color: #1d4ed8;
+    .duo section {
+      padding-top: 76px;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
+      flex-direction: column;
     }
+
+    .duo .col { display: flex; flex-direction: column; }
+
+    .duo #awards .panel { flex: 1; }
+
+    .list { padding: 6px 22px; }
+
+    .row {
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr);
+      gap: 14px;
+      padding: 13px 0;
+    }
+
+    .row + .row { border-top: 1px solid var(--border); }
+
+    .row .t-date { padding-top: 1px; }
+
+    .row b {
+      display: block;
+      color: var(--ink);
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .row .at { display: block; color: var(--text); font-size: 14px; }
+    .row .sub { display: block; color: var(--muted); font-size: 13px; line-height: 1.5; margin-top: 2px; }
+
+    /* footer */
 
     .footer {
-      padding: 54px 0 70px;
-      text-align: center;
+      position: relative;
+      margin-top: 88px;
+      padding: 26px 0 48px;
+    }
+
+    .footer::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--violet), var(--cyan), var(--pink), transparent);
+      opacity: 0.6;
+    }
+
+    .footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font: 500 12px var(--mono);
       color: var(--muted);
-      font-size: 14px;
     }
 
-    @media (max-width: 860px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
+    /* reveal */
+
+    @media (prefers-reduced-motion: no-preference) {
+      .js [data-reveal] {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
       }
 
-      .hero-photo-wrap {
-        width: min(72vw, 320px);
-        justify-self: center;
-        order: -1;
-      }
-
-      h1,
-      .subtitle {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .stats,
-      .grid,
-      .skills,
-      .project-card,
-      .contact-panel {
-        grid-template-columns: 1fr;
-      }
-
-      .timeline-item {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
+      .js [data-reveal].in { opacity: 1; transform: none; }
     }
 
-    @media (max-width: 760px) {
-      .nav {
-        border-radius: 24px;
-        align-items: flex-start;
-        gap: 12px;
-        flex-direction: column;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
 
-      .nav-links {
-        width: 100%;
-        justify-content: space-between;
-        gap: 10px;
-        font-size: 13px;
-        overflow-x: auto;
-      }
+    /* ================= responsive ================= */
 
+    @media (max-width: 880px) {
       .hero {
-        padding-top: 72px;
+        grid-template-columns: 1fr;
+        gap: 44px;
       }
 
-      .hero-photo-wrap {
-        width: min(78vw, 280px);
+      .portrait {
+        order: -1;
+        width: min(68vw, 280px);
+        justify-self: center;
+        margin-top: 8px;
       }
 
-      .section-card {
-        border-radius: 26px;
+      .duo { grid-template-columns: 1fr; gap: 0; }
+    }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 0 18px; }
+
+      main.wrap { padding-top: 96px; }
+
+      .actions { gap: 8px; }
+      .btn { padding: 9px 13px; font-size: 13.5px; gap: 7px; }
+
+      .nav { width: calc(100% - 32px); justify-content: space-between; }
+      .nav-link { display: none; }
+      .nav-name { display: block; margin-right: auto; }
+
+      h1 { font-size: clamp(40px, 12.6vw, 64px); }
+
+      section, .duo section { padding-top: 60px; }
+
+      .sec-head h2 { font-size: 28px; }
+
+      .news { padding: 10px 18px; }
+      .t-item { grid-template-columns: 1fr; gap: 2px; }
+
+      .pub {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 18px;
       }
 
-      .pub-head {
-        flex-direction: column;
-      }
+      .pub-side { flex-direction: row; align-items: center; gap: 10px; }
+
+      .list { padding: 4px 18px; }
+      .row { grid-template-columns: 1fr; gap: 2px; }
     }
   </style>
 </head>
 
 <body>
-  <div class="page">
-    <nav class="nav">
-      <a class="brand" href="./">
-        <span class="brand-mark">JW</span>
-        <span>Jungmyung Wi</span>
-      </a>
-
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#publications">Publications</a>
-        <a href="#awards">Awards</a>
-        <a href="#projects">Projects</a>
-      </div>
-    </nav>
-
-    <main>
-      <section class="hero" id="top">
-        <div class="hero-inner">
-          <div class="hero-copy">
-            <div class="eyebrow">Graduate Student Researcher · Artificial Intelligence</div>
-            <h1>Jungmyung Wi</h1>
-            <p class="subtitle">
-              I work on visual generative models, vision-language models, and domain transfer
-              with a focus on reward optimization and alignment for compositional text-to-image generation.
-            </p>
-
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#publications">View Publications</a>
-              <a class="btn btn-light" href="mailto:okwjm0107@gmail.com">Email</a>
-              <a class="btn btn-light" href="https://github.com/TheDarkKnight-21th" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a class="btn btn-light" href="https://www.linkedin.com/in/okwjm0107" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
-          </div>
-
-          <div class="hero-photo-wrap">
-            <img class="hero-photo" src="images/real_profile1.jpg" alt="Jungmyung Wi profile photo" />
-          </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat"><b>5</b><span>Papers</span></div>
-          <div class="stat"><b>4</b><span>Excellence prize awards</span></div>
-          <div class="stat"><b>AI</b><span>Generative models & VLMs</span></div>
-        </div>
-      </section>
-
-      <section id="about">
-        <div class="section-card">
-          <div class="section-title">About</div>
-          <h2>Researcher in visual generation and alignment.</h2>
-          <p>
-            I am a master's student in Artificial Intelligence at Korea University and a researcher in UTL Lab.
-            My research interests include image generative models, text-to-image diffusion models,
-            vision-language models, and domain transfer. Looking ahead, I am interested in whether
-            foundation models truly perceive and reason about the world, beyond simply improving them
-            with supervised fine-tuning.
-          </p>
-
-          <div class="grid">
-            <div class="mini-card">
-              <strong>Research Interests</strong>
-              <p>Text-to-image generation, diffusion models, VLMs, domain generalization, and unsupervised domain adaptation.</p>
-            </div>
-            <div class="mini-card">
-              <strong>Future Work</strong>
-              <p>World models, vision-language-action models, and reasoning in LLMs and mLLMs.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="education">
-        <div class="section-card">
-          <div class="section-title">Education</div>
-          <h2>Education & research experience</h2>
-
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="time">2024.03 — Present</div>
-              <div>
-                <h3>Korea University</h3>
-                <p><b>Master's Degree in Artificial Intelligence</b> · Seoul, Republic of Korea</p>
-                <p>UTL Lab Researcher · Advisor: Prof. Donghyun Kim</p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="time">2018.03 — 2024.02</div>
-              <div>
-                <h3>Dankook University</h3>
-                <p><b>Bachelor's Degree in Mobile System Engineering</b> · Yongin, Republic of Korea</p>
-                <p>HAIL Lab Undergraduate Research Intern · Advisor: Prof. Dongjae Kim</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="publications">
-        <div class="section-card">
-          <div class="section-title">Publications</div>
-          <h2>Selected papers</h2>
-
-          <div class="pub-list">
-            <article class="pub">
-              <div class="pub-head">
-                <h3>Correlation-Weighted Multi-Reward Optimization for Compositional Generation</h3>
-                <span class="tag green">ECCV 2026</span>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Sole first author</span>
-                <span class="tag purple">Text-to-Image</span>
-                <span class="tag gray">Reward Optimization</span>
-              </div>
-              <div class="pub-links">
-                <a class="small-link" href="./CMO/">Project</a>
-                <a class="small-link" href="https://arxiv.org/abs/2603.18528" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a class="small-link" href="https://github.com/TheDarkKnight-21th/CMO" target="_blank" rel="noopener noreferrer">Code</a>
-                <a class="small-link" href="https://huggingface.co/collections/Bruece/cmo" target="_blank" rel="noopener noreferrer">Model</a>
-              </div>
-            </article>
-
-            <article class="pub">
-              <div class="pub-head">
-                <h3>Self-Improving Diffusion Classifiers with Minority Preference Optimization</h3>
-                <span class="tag green">ECCV 2026</span>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Co-first author</span>
-                <span class="tag purple">Diffusion Classifier</span>
-                <span class="tag gray">GRPO</span>
-              </div>
-              <div class="pub-links">
-                <a class="small-link" href="./MiPO/">Project</a>
-                <a class="small-link" href="https://arxiv.org/abs/2607.03770v1" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a class="small-link" href="https://github.com/gustn9609/MiPO" target="_blank" rel="noopener noreferrer">Code</a>
-              </div>
-            </article>
-
-            <article class="pub">
-              <div class="pub-head">
-                <h3>Delving into Pre-training for Domain Transfer: A Broad Study of Pre-training for Domain Generalization and Domain Adaptation</h3>
-                <span class="tag green">IJCV in 2026</span>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Sole first author</span>
-                <span class="tag purple">Domain Transfer</span>
-                <span class="tag gray">Pre-training</span>
-              </div>
-              <div class="pub-links">
-                <a class="small-link" href="https://link.springer.com/article/10.1007/s11263-025-02590-5" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a class="small-link" href="https://github.com/TheDarkKnight-21th/Pretraining_Effect_in_DomainTransfer" target="_blank" rel="noopener noreferrer">Code</a>
-
-              </div>
-            </article>
-
-            <article class="pub">
-              <div class="pub-head">
-                <h3>Training-Free Label Space Alignment for Universal Domain Adaptation</h3>
-                <span class="tag green">EAAI in 2026</span>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Co-author</span>
-                <span class="tag purple">UDA</span>
-              </div>
-              <div class="pub-links">
-                <a class="small-link" href="https://www.sciencedirect.com/science/article/pii/S0952197626018427" target="_blank" rel="noopener noreferrer">Paper</a>
-              </div>
-            </article>
-
-            <article class="pub">
-              <div class="pub-head">
-                <h3>Evaluating Vision Transformer for Deep Reinforcement Learning</h3>
-                <span class="tag gray">KIISE 2023</span>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Co-first author</span>
-                <span class="tag purple">ViT</span>
-                <span class="tag gray">Deep RL</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="awards">
-        <div class="section-card">
-          <div class="section-title">Awards</div>
-          <h2>Awards</h2>
-
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="time">2025.08</div>
-              <div>
-                <h3>Samsung Collegiate Programming Challenge 2025 (AI)</h3>
-                <p>Excellence Prize · Samsung Research</p>
-                <p>Developed an efficient and lightweight VLM for general VQA tasks.</p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="time">2023.12</div>
-              <div>
-                <h3>Bio Health Data AI Contest (Dentistry)</h3>
-                <p>Excellence Prize · Hongik University, Samsung Medical Center, Kyung Hee University Dental Hospital</p>
-                <p>Classified oral health risk using CT image data in a closed environment.</p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="time">2022.12</div>
-              <div>
-                <h3>Space Radio Disaster Prediction AI Competition</h3>
-                <p>Excellence Prize · National Radio Research Agency</p>
-                <p>Built classification and regression models using space radio signals.</p>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="time">2022.07</div>
-              <div>
-                <h3>Dacon Seoul Bike Rental Prediction</h3>
-                <p>Excellence Prize · Yongin City in Republic of Korea</p>
-                <p>Predicted bike rental demand using feature engineering and machine learning models.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills">
-        <div class="section-card">
-          <div class="section-title">Skills</div>
-          <h2>Skills & coursework</h2>
-
-          <div class="skills">
-            <div class="skill-block">
-              <h3>Programming</h3>
-              <div class="chips">
-                <span class="chip">Python</span>
-                <span class="chip">PyTorch</span>
-                <span class="chip">C</span>
-              </div>
-            </div>
-
-            <div class="skill-block">
-              <h3>Research Topics</h3>
-              <div class="chips">
-                <span class="chip">Computer Vision</span>
-                <span class="chip">Text-to-Image</span>
-                <span class="chip">Diffusion Models</span>
-                <span class="chip">VLM</span>
-                <span class="chip">Domain Transfer</span>
-                <span class="chip">Reinforcement Learning</span>
-              </div>
-            </div>
-
-            <div class="skill-block">
-              <h3>Coursework</h3>
-              <div class="chips">
-                <span class="chip">Machine Learning</span>
-                <span class="chip">Deep Learning</span>
-                <span class="chip">Linear Algebra</span>
-                <span class="chip">Probability & Statistics</span>
-              </div>
-            </div>
-
-            <div class="skill-block">
-              <h3>Languages</h3>
-              <div class="chips">
-                <span class="chip">Korean · Native</span>
-                <span class="chip">English · Intermediate</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects">
-        <div class="section-card">
-          <div class="section-title">Projects</div>
-          <h2>Project pages</h2>
-
-          <div class="project-card">
-            <a class="project-main" href="./CMO/">
-              <div>
-                <h3>CMO Project Page</h3>
-                <p>
-                  A project page for Correlation-Weighted Multi-Reward Optimization,
-                  including paper links, method overview, benchmark results, and visual comparisons.
-                </p>
-              </div>
-              <span class="btn btn-primary" style="width:max-content; margin-top:24px;">Open CMO Page →</span>
-            </a>
-
-            <div class="project-side">
-              <a class="project-link" href="https://arxiv.org/abs/2603.18528" target="_blank" rel="noopener noreferrer">
-                <span>CMO Paper</span><span>↗</span>
-              </a>
-              <a class="project-link" href="https://github.com/TheDarkKnight-21th/CMO" target="_blank" rel="noopener noreferrer">
-                <span>CMO Code</span><span>↗</span>
-              </a>
-              <a class="project-link" href="https://huggingface.co/collections/Bruece/cmo" target="_blank" rel="noopener noreferrer">
-                <span>CMO Models</span><span>↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact">
-        <div class="section-card">
-          <div class="section-title">Contact</div>
-          <h2>Contact</h2>
-          <p>
-            Feel free to reach out for research discussions, collaboration, or project questions.
-          </p>
-
-          <div class="contact-panel">
-            <a class="contact-link" href="mailto:okwjm0107@gmail.com">
-              <span>Email</span><span>okwjm0107@gmail.com</span>
-            </a>
-            <a class="contact-link" href="https://github.com/TheDarkKnight-21th" target="_blank" rel="noopener noreferrer">
-              <span>GitHub</span><span>TheDarkKnight-21th ↗</span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      © 2026 Jungmyung Wi. Built with GitHub Pages.
-    </footer>
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="blob b4"></div>
+    <div class="grid-lines"></div>
+    <div class="noise"></div>
   </div>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="mark" href="#top" aria-label="Back to top">JW</a>
+    <span class="nav-name">Jungmyung Wi</span>
+    <a class="nav-link" href="#news">News</a>
+    <a class="nav-link" href="#publications">Publications</a>
+    <a class="nav-link" href="#education">Education</a>
+    <a class="nav-link" href="#awards">Awards</a>
+    <button class="theme-btn" type="button" aria-label="Switch to light mode">
+      <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2M12 20.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M1.5 12h2M20.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>
+      <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </nav>
+
+  <main class="wrap" id="top">
+    <header class="hero">
+      <div data-reveal>
+        <div class="status-row">
+          <div class="status"><span class="dot violet still"></span>M.S. @ Korea University · UTL Lab</div>
+          <div class="status"><span class="dot"></span>Research Intern @ NAVER Cloud</div>
+        </div>
+
+        <h1>Jungmyung Wi<span class="period">.</span></h1>
+
+        <p class="tagline">
+          <span class="arrow">→</span>Focused on <span class="rotator grad-text" aria-live="polite">visual generative models</span>
+        </p>
+
+        <div class="bio">
+          <p>
+            I am a master's student in Artificial Intelligence at Korea University, advised by
+            Prof. <a href="https://cs-people.bu.edu/donhk/" target="_blank" rel="noopener noreferrer">Donghyun Kim</a> in the UTL Lab,
+            and currently a Research Intern at NAVER Cloud.
+            I work on visual generative models and vision-language models, with a focus on
+            <strong>reward optimization and alignment</strong>.
+            I have also worked on domain transfer, including domain generalization and adaptation.
+          </p>
+          <p>
+            Looking ahead, I am interested in whether foundation models truly perceive and reason about the world,
+            beyond what supervised fine-tuning can offer — toward <strong>world models</strong>,
+            <strong>vision-language-action models</strong>, and <strong>reasoning in LLMs and MLLMs</strong>.
+          </p>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:okwjm0107@gmail.com" title="okwjm0107@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            Get in touch
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/TheDarkKnight-21th" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/okwjm0107" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="portrait" data-reveal>
+        <div class="frame">
+          <img src="images/real_profile1.jpg" alt="Portrait of Jungmyung Wi" />
+        </div>
+      </div>
+    </header>
+
+    <section id="news" data-reveal>
+      <div class="sec-head"><span class="sec-num grad-text">01</span><h2>News</h2></div>
+      <div class="panel news">
+        <ul class="timeline">
+          <li class="t-item">
+            <span class="t-date">Oct 2026</span>
+            <span>Joined <b>NAVER Cloud</b> as a Research Intern.<span class="hot">NEW</span></span>
+          </li>
+          <li class="t-item">
+            <span class="t-date">Sep 2026</span>
+            <span>Our paper on scene segmentation for <a href="https://arxiv.org/abs/2608.28699" target="_blank" rel="noopener noreferrer">movie RAG</a> is accepted to <b>NeurIPS 2026</b> (Evaluations &amp; Datasets Track).</span>
+          </li>
+          <li class="t-item">
+            <span class="t-date">Jun 2026</span>
+            <span>Two papers, <a href="./CMO/">CMO</a> and <a href="./MiPO/">MiPO</a>, are accepted to <b>ECCV 2026</b>.</span>
+          </li>
+          <li class="t-item">
+            <span class="t-date">Jan 2026</span>
+            <span>Our study on pre-training for domain transfer is published in <b>IJCV</b>.</span>
+          </li>
+          <li class="t-item">
+            <span class="t-date">Aug 2025</span>
+            <span>Received the Excellence Prize at the <b>Samsung Collegiate Programming Challenge 2025</b> (AI).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications" data-reveal>
+      <div class="sec-head"><span class="sec-num grad-text">02</span><h2>Publications</h2></div>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge neurips">NeurIPS 2026</span>
+          <span class="who">Co-author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Beyond Visual Boundaries: Rethinking Scene Segmentation for Movie RAG</h3>
+          <p class="pub-authors">Dong-Hee Kim, Seonwoo Choi, Changbeen Kim, <span class="me">Jungmyung Wi</span>, Juyeon Ko, Youngju Choi, Il Hyeon Mun, Hyunwoo J. Kim, Donghyun Kim</p>
+          <p class="pub-venue">Neural Information Processing Systems (NeurIPS), Evaluations &amp; Datasets Track, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2608.28699" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge eccv">ECCV 2026</span>
+          <span class="who lead grad-text">First author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Correlation-Weighted Multi-Reward Optimization for Compositional Generation</h3>
+          <p class="pub-authors"><span class="me">Jungmyung Wi</span>, Hyunsoo Kim, Donghyun Kim</p>
+          <p class="pub-venue">European Conference on Computer Vision (ECCV), 2026</p>
+          <div class="pub-links">
+            <a href="./CMO/">Project</a>
+            <a href="https://arxiv.org/abs/2603.18528" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a href="https://github.com/TheDarkKnight-21th/CMO" target="_blank" rel="noopener noreferrer">Code</a>
+            <a href="https://huggingface.co/collections/Bruece/cmo" target="_blank" rel="noopener noreferrer">Models</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge eccv">ECCV 2026</span>
+          <span class="who lead grad-text">Co-first author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Self-Improving Diffusion Classifiers with Minority Preference Optimization</h3>
+          <p class="pub-authors">Hyunsoo Kim<sup>*</sup>, <span class="me">Jungmyung Wi</span><sup>*</sup>, Soobin Um, Donghyun Kim<sup>†</sup>, Suhyun Kim<sup>†</sup></p>
+          <p class="pub-venue">European Conference on Computer Vision (ECCV), 2026</p>
+          <div class="pub-links">
+            <a href="./MiPO/">Project</a>
+            <a href="https://arxiv.org/abs/2607.03770" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a href="https://github.com/gustn9609/MiPO" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge ijcv">IJCV 2026</span>
+          <span class="who lead grad-text">First author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Delving into Pre-training for Domain Transfer: A Broad Study of Pre-training for Domain Generalization and Domain Adaptation</h3>
+          <p class="pub-authors"><span class="me">Jungmyung Wi</span>, Youngkyun Jang, Dujin Lee, Myeongseok Nam, Donghyun Kim</p>
+          <p class="pub-venue">International Journal of Computer Vision (IJCV), 2026</p>
+          <div class="pub-links">
+            <a href="https://link.springer.com/article/10.1007/s11263-025-02590-5" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/TheDarkKnight-21th/Pretraining_Effect_in_DomainTransfer" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge eaai">EAAI 2026</span>
+          <span class="who">Co-author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Training-Free Label Space Alignment for Universal Domain Adaptation</h3>
+          <p class="pub-authors">Dujin Lee, Sojung An, <span class="me">Jungmyung Wi</span>, Kuniaki Saito, Donghyun Kim</p>
+          <p class="pub-venue">Engineering Applications of Artificial Intelligence (EAAI), 2026</p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S0952197626018427" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://arxiv.org/abs/2509.17452" target="_blank" rel="noopener noreferrer">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-side">
+          <span class="badge kiise">KIISE 2023</span>
+          <span class="who lead grad-text">Co-first author</span>
+        </div>
+        <div>
+          <h3 class="pub-title">Evaluating Vision Transformer for Deep Reinforcement Learning</h3>
+          <p class="pub-venue">Korean Institute of Information Scientists and Engineers (KIISE), 2023</p>
+        </div>
+      </article>
+
+      <p class="legend">* Equal contribution &nbsp;·&nbsp; † Equal advising</p>
+    </section>
+
+    <div class="duo">
+      <div class="col">
+      <section id="education" data-reveal>
+        <div class="sec-head"><span class="sec-num grad-text">03</span><h2>Education</h2></div>
+        <div class="panel list">
+          <div class="row">
+            <span class="t-date">2024 –<br />Present</span>
+            <span>
+              <b>M.S. in Artificial Intelligence</b>
+              <span class="at">Korea University</span>
+              <span class="sub">UTL Lab · Advisor: Prof. Donghyun Kim</span>
+            </span>
+          </div>
+          <div class="row">
+            <span class="t-date">2018 –<br />2024</span>
+            <span>
+              <b>B.S. in Mobile System Engineering</b>
+              <span class="at">Dankook University</span>
+              <span class="sub">Undergraduate Research Intern, HAIL Lab · Advisor: Prof. Dongjae Kim</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" data-reveal>
+        <div class="sec-head"><span class="sec-num grad-text">04</span><h2>Experience</h2></div>
+        <div class="panel list">
+          <div class="row">
+            <span class="t-date">Oct 2026 –<br />Present</span>
+            <span>
+              <b>Research Intern</b>
+              <span class="at">NAVER Cloud</span>
+            </span>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <section id="awards" data-reveal>
+        <div class="sec-head"><span class="sec-num grad-text">05</span><h2>Awards</h2></div>
+        <div class="panel list">
+          <div class="row">
+            <span class="t-date">2025</span>
+            <span>
+              <b>Samsung Collegiate Programming Challenge 2025 (AI)</b>
+              <span class="sub">Excellence Prize · Samsung Research</span>
+            </span>
+          </div>
+          <div class="row">
+            <span class="t-date">2023</span>
+            <span>
+              <b>Bio Health Data AI Contest (Dentistry)</b>
+              <span class="sub">Excellence Prize · Hongik University, Samsung Medical Center, Kyung Hee University Dental Hospital</span>
+            </span>
+          </div>
+          <div class="row">
+            <span class="t-date">2022</span>
+            <span>
+              <b>Space Radio Disaster Prediction AI Competition</b>
+              <span class="sub">Excellence Prize · National Radio Research Agency</span>
+            </span>
+          </div>
+          <div class="row">
+            <span class="t-date">2022</span>
+            <span>
+              <b>Dacon Seoul Bike Rental Prediction</b>
+              <span class="sub">Excellence Prize · Yongin City</span>
+            </span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Jungmyung Wi</span>
+      <span>Last updated · Nov 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* theme toggle (dark is the default look) */
+      var btn = document.querySelector('.theme-btn');
+      var sun = btn.querySelector('.icon-sun');
+      var moon = btn.querySelector('.icon-moon');
+      var meta = document.querySelector('meta[name="theme-color"]');
+
+      function isLight() { return root.getAttribute('data-theme') === 'light'; }
+
+      function sync() {
+        var light = isLight();
+        sun.hidden = light;
+        moon.hidden = !light;
+        btn.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
+        if (meta) meta.setAttribute('content', light ? '#f5f5fb' : '#07070c');
+      }
+
+      btn.addEventListener('click', function () {
+        var next = isLight() ? 'dark' : 'light';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        sync();
+      });
+      sync();
+
+      /* rotating focus line */
+      var rot = document.querySelector('.rotator');
+      var words = [
+        'visual generative models',
+        'vision-language models',
+        'reward optimization & alignment'
+      ];
+      var i = 0;
+      if (rot && !reduce) {
+        setInterval(function () {
+          rot.classList.add('out');
+          setTimeout(function () {
+            i = (i + 1) % words.length;
+            rot.textContent = words[i];
+            rot.classList.remove('out');
+          }, 350);
+        }, 2800);
+      }
+
+      /* reveal on scroll */
+      var items = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window && !reduce) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+          });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        items.forEach(function (el) { io.observe(el); });
+      } else {
+        items.forEach(function (el) { el.classList.add('in'); });
+      }
+
+      /* spotlight on publication cards */
+      document.querySelectorAll('.pub').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+
+      /* portrait tilt */
+      var portrait = document.querySelector('.portrait');
+      if (portrait && !reduce && window.matchMedia('(pointer: fine)').matches) {
+        portrait.addEventListener('pointermove', function (e) {
+          var r = portrait.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          portrait.style.transform = 'perspective(900px) rotateY(' + (x * 10) + 'deg) rotateX(' + (-y * 10) + 'deg)';
+        });
+        portrait.addEventListener('pointerleave', function () {
+          portrait.style.transform = '';
+        });
+      }
+
+      /* scrollspy */
+      var links = {};
+      document.querySelectorAll('.nav-link').forEach(function (a) {
+        links[a.getAttribute('href').slice(1)] = a;
+      });
+      if ('IntersectionObserver' in window) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              Object.keys(links).forEach(function (k) { links[k].classList.toggle('active', k === e.target.id); });
+            }
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        Object.keys(links).forEach(function (id) {
+          var s = document.getElementById(id);
+          if (s) spy.observe(s);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
