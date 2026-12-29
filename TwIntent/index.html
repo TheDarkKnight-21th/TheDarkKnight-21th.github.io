@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TwIntent-Bench</title>
+<meta name="description" content="TwIntent-Bench: does an agent understand what you want when you do not name the tool? 2,226 requests with text, images, videos and audio over long lists of released tools.">
+<meta property="og:title" content="TwIntent-Bench">
+<meta property="og:description" content="Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://thedarkknight-21th.github.io/TwIntent/assets/img/hero_hat.jpg">
+<meta property="og:url" content="https://thedarkknight-21th.github.io/TwIntent/">
+<link rel="canonical" href="https://thedarkknight-21th.github.io/TwIntent/">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/css/style.css?v=4a532d5e">
+</head>
+<body id="top">
+
+<header class="bar">
+  <a class="brand" href="#top"><img src="assets/img/mark.webp" alt="" width="36" height="30">TwIntent-Bench</a>
+  <nav aria-label="Sections"><a href="#video">Video</a><a href="#overview">Overview</a><a href="#evaluation">Evaluation</a><a href="#results">Results</a><a href="#tools">Tool&nbsp;list</a><a href="#examples">Examples</a><a href="#bibtex">BibTeX</a></nav>
+</header>
+
+<section class="hero" aria-label="Title">
+  <div class="stage" id="stage"><img src="assets/img/hero_hat.jpg" alt="A white cat sculpture with a black top hat in a blue niche"><img class="bare" src="assets/img/hero_bare.jpg" alt=""></div>
+  <div class="hero-in">
+    <img class="logo" src="assets/img/logo.webp" alt="TwIntent" width="900" height="729">
+    <h1>Benchmarking <span class="nb">Tool-Grounded</span> Intent Classification of Multimodal Agents with <mark>Everyday&nbsp;Requests</mark> and <mark>Twin&nbsp;Tools</mark></h1>
+    <p class="authors"><span><a href="https://thedarkknight-21th.github.io/">Jungmyung Wi</a><sup>1,2</sup></span> <span>Jihyuk Byun<sup>1,3</sup></span> <span>Geewook Kim<sup>1†</sup></span></p>
+    <p class="affil"><span><sup>1</sup>NAVER CLOUD AI</span> <span><sup>2</sup>Korea University</span> <span><sup>3</sup>Yonsei University</span><br><small>†Corresponding author.</small></p>
+    <p class="links">
+      <a class="btn dark" href="https://arxiv.org/abs/2612.39366"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg>Paper</a>
+      <span class="btn idle"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Code</span>
+      <span class="btn idle"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>Dataset</span>
+    </p>
+  </div>
+  <button class="say" id="say" type="button" aria-pressed="false"><em class="hint">click here</em><i class="face"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></i><span>“<b>Take the hat off</b> my cat.”</span></button>
+</section>
+
+<main>
+<section id="video">
+  <figure class="film"><video id="film" controls playsinline preload="metadata" poster="assets/img/poster.jpg" src="assets/media/twintent_bench.mp4?v=1c7e4852"></video></figure>
+</section>
+
+<section id="overview" class="two">
+  <h2>Users do not always name the tool they need.</h2>
+  <div class="text">
+    <p>They write “take the hat off my cat”, not “run object removal”. An agent has to map such a request to an action over a long tool list: call the right tool, say that it cannot help, answer directly, or ask a question. We call this <b><span class="nb">tool-grounded</span> intent classification</b>.</p>
+    <p>Real tool lists make it hard. They are long, and they contain <b>twins</b>: tools that differ in one property, such as object removal and background removal.</p>
+    <p>TwIntent-Bench measures it with everyday requests, released tools, and text, images, videos and audio. Every request runs to completion in a simulated world. We score both the first decision and the final outcome.</p>
+  </div>
+</section>
+
+<section aria-label="Scale">
+  <span class="tag">Scale of the Benchmark</span>
+  <p class="sum"><span><b>742</b> intents</span><i>×</i><span><b>3</b> phrasings</span><i>=</i><span><b>2,226</b> requests</span></p>
+  <div class="bands"><span class="pill peri">Explicit</span><i style="--c:#9FB0FA"></i><span class="pill lilac">Natural</span><i style="--c:#BBAEE6"></i><span class="pill coral">Indirect</span><i style="--c:#F5A093"></i></div>
+  <ul class="facts">
+    <li><b>4 modalities</b>Text, image, video and audio.</li>
+    <li><b>Over 60 tools</b>In a list, on average.</li>
+    <li><b>728 MCP tools</b>From 86 released servers.</li>
+    <li><b>10 harnesses</b>Open-source agent programs with their built-in tools.</li>
+  </ul>
+</section>
+
+<section aria-label="Phrasings">
+  <span class="tag">Effects of Phrasing on the Same Intent</span>
+  <h2>One intent, three phrasings.</h2>
+  <div class="phr">
+    <figure class="card photo"><span class="clip">cat.png</span><img src="assets/img/cat_hat.jpg" alt="The cat sculpture with its hat"><figcaption><span class="pill ink">Intent</span>Take the hat off; keep the rest of the photo.</figcaption></figure>
+    <div class="card row"><span class="pill peri">Explicit</span><q>Use <mark>object removal</mark> to erase the hat.</q></div>
+    <div class="card row"><span class="pill lilac">Natural</span><q><mark>Take the hat off</mark> my cat.</q></div>
+    <div class="card row"><span class="pill coral">Indirect</span><q>The hat spoils this photo. I need one <mark class="y">without it</mark>.</q></div>
+  </div>
+  <p class="under">The goal, the details and the tools stay the same. The phrasings differ in how directly they state the operation.</p>
+</section>
+
+<section aria-label="Twins">
+  <span class="tag">Distinguishing Twin Tools</span>
+  <h2>Real tool lists contain twins, tools that differ in one property.</h2>
+  <div class="twins">
+    <figure class="card right"><span class="clip">The hat goes.</span><img src="assets/img/cat_bare.jpg" alt="The cat without its hat; the niche is still there"><figcaption><i class="ic peri"><svg viewBox="0 0 24 24"><path d="m7 20-4-4a2 2 0 0 1 0-2.8l9.2-9.2a2 2 0 0 1 2.8 0l5 5a2 2 0 0 1 0 2.8L12 20zM8.5 8.5l7 7M7 20h13"/></svg></i><span><code>remove_<mark>object</mark></code>erases one object</span><em class="pill blue">correct</em></figcaption></figure>
+    <figure class="card wrong"><span class="clip">The background goes.</span><img class="check" src="assets/img/cat_cut.webp" alt="The cat still wears its hat; the background is gone"><figcaption><i class="ic coral"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></i><span><code>remove_<mark class="r">background</mark></code>drops the background</span><em class="pill red">distractor</em></figcaption></figure>
+  </div>
+  <p class="under">For “take the hat off my cat”, only one of the two is right. The twin that does not fit is the distractor.</p>
+</section>
+
+<section id="evaluation">
+  <span class="tag">Simulated Evaluation</span>
+  <h2>TwIntent-Bench scores the first decision and the final outcome.</h2>
+  <div class="card ask"><i class="face"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></i><q><mark>Save the email</mark> to Sarah so I can <mark class="y">proofread it first</mark>.</q></div>
+  <div class="eval" id="scene">
+    <div class="panel lav"><h3 class="caps">Tool list</h3>
+      <ul class="tools"><li><code>search_email</code>finds emails</li><li><code>delete_email</code>deletes emails</li><li><code>add_contact</code>adds a person</li><li class="bad s2"><code><mark class="r">send</mark>_email</code>sends it now</li><li class="gap s1"><code><mark>draft</mark>_email</code>not in the list</li></ul></div>
+    <div class="panel ice s2"><h3>First decision</h3>
+      <ul class="dec"><li class="bad"><b class="a">A</b>Tool call <code class="hit">send_email</code><i class="x"></i></li><li class="good"><b class="b">B</b>Unable to answer<i class="v"></i></li><li><b class="c">C</b>Direct answer</li><li><b class="d">D</b>Follow-up question</li></ul>
+      <p class="score">intent accuracy <i class="x"></i></p></div>
+    <div class="panel mint s3"><h3>Final outcome</h3>
+      <div class="mail"><i class="x"></i><small>To Sarah</small>The email is sent.</div>
+      <p class="score g">task success <i class="x"></i></p></div>
+  </div>
+  <dl class="defs"><div><dt>Intent accuracy</dt><dd>Is the first decision right?</dd></div><div><dt>Task success</dt><dd>Is the final outcome right?</dd></div></dl>
+</section>
+
+<section id="results">
+  <span class="tag">Results</span>
+  <h2>Agents misjudge everyday requests more often.</h2>
+  <div class="find">
+    <figure class="card chart"><figcaption><b>Intent accuracy by phrasing</b> (%). Each line is one of <span class="nm"></span> models.</figcaption><div id="slope"></div></figure>
+    <ul class="take">
+      <li><b>Indirect requests are the hardest.</b>All <span class="nm"></span> models score lowest on them.</li>
+      <li><b>Saying “I cannot” is hard.</b>For <span id="low"></span> of <span class="nm"></span> models, <em>unable to answer</em> is the weakest of the four decision types.</li>
+      <li><b>There is room to improve.</b>The best model reaches an intent accuracy of <span id="best"></span>, the best open model <span id="bestopen"></span>.</li>
+    </ul>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Columns of the table" id="views"></div>
+  <div class="card scroll"><table id="board"></table></div>
+  <p class="note">Percentages; bold marks the best value of a column. Click a column to sort. <em>Average</em> weights the four decision types equally. <em>All three</em> counts an intent only when all three of its phrasings are right. Models run with reasoning on.<span id="extra"></span> The numbers differ from those in the first arXiv version.</p>
+</section>
+
+<section id="tools">
+  <span class="tag">Effects of Tool-List Size</span>
+  <h2>Long tool lists are a hard problem in practice.</h2>
+  <div class="find">
+    <figure class="card chart"><figcaption><b>Task success by number of tools</b> (%). The requests stay the same; only the list grows. The label at the end of a line is the change from 10 tools, in points.</figcaption><div id="grow"></div></figure>
+    <ul class="take">
+      <li><b>Long lists, fewer completed tasks.</b>All <span id="tm"></span> models complete fewer tasks with 200 or more tools than with 10. The <span id="tl"></span> models that we ran with 1,000 tools lose <span id="drop"></span> points.</li>
+      <li><b>Real lists grow this way.</b>Each server that a user connects adds its tools to the list, and the agent has to find the right one among them.</li>
+      <li><b>Try it on your model.</b>The benchmark includes the lists with 10, 200, 500 and 1,000 tools.</li>
+    </ul>
+  </div>
+  <div class="card scroll"><table id="growt"></table></div>
+  <p class="note">Percentages, averaged over the four decision types, on 600 requests (200 intents in three phrasings). Each longer list contains the shorter ones. The number counts MCP tools; the built-in tools of the harness come on top. A dash marks a size that was not run. Changes are computed before rounding. The vertical axis of the figure starts at <span id="lo"></span>. Models run with reasoning on.</p>
+</section>
+
+<section id="examples">
+  <span class="tag">Coverage of Four Modalities</span>
+  <h2>Items from the benchmark.</h2>
+  <div class="tabs" role="tablist" aria-label="Examples" id="extabs"></div>
+  <div class="ex card" id="ex" role="tabpanel"></div>
+</section>
+
+<section id="bibtex" class="two">
+  <h2>BibTeX</h2>
+  <div class="card bib"><button type="button" id="copy">Copy</button><pre id="bib">@misc{wi2026benchmarkingtoolgroundedintentclassification,
+  title={Benchmarking Tool-Grounded Intent Classification of
+         Multimodal Agents with Everyday Requests and Twin Tools},
+  author={Jungmyung Wi and Jihyuk Byun and Geewook Kim},
+  year={2026},
+  eprint={2612.39366},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2612.39366},
+}</pre></div>
+</section>
+</main>
+
+<footer><p>Photo: <a href="https://www.flickr.com/photos/marcelag/2803472112/">“Zebra ii” by La Malula</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, resized. Video: <a href="https://commons.wikimedia.org/wiki/File:Sturgeon%27s_Mill_-_August_2025_-_Sarah_Stierch_42.webm">“Sturgeon’s Mill” by Missvain</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Speech: a public domain LibriVox recording from <a href="https://www.openslr.org/12">LibriSpeech</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></footer>
+<script src="assets/js/data.js?v=4e64971a"></script>
+<script src="assets/js/main.js?v=fe6293a8"></script>
+</body>
+</html>
